@@ -1,0 +1,196 @@
+.viena {
+  background-color: transparent;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.viena .div {
+  background: linear-gradient(
+    270deg,
+    rgba(23, 71, 50, 1) 0%,
+    rgba(6, 128, 79, 1) 100%
+  );
+  width: 2771px;
+  height: 1557px;
+  position: relative;
+}
+
+.viena .overlap-group {
+  position: absolute;
+  width: 302px;
+  height: 89px;
+  top: 74px;
+  left: 2444px;
+  background-color: #ffffff;
+}
+
+.viena .text-wrapper {
+  position: absolute;
+  top: 15px;
+  left: 69px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #088250;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .text-wrapper-2 {
+  position: absolute;
+  top: 89px;
+  left: 853px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .text-wrapper-3 {
+  position: absolute;
+  top: 89px;
+  left: 2243px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .text-wrapper-4 {
+  position: absolute;
+  top: 89px;
+  left: 1627px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .text-wrapper-5 {
+  position: absolute;
+  top: 89px;
+  left: 1431px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .text-wrapper-6 {
+  position: absolute;
+  top: 89px;
+  left: 1145px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .text-wrapper-7 {
+  position: absolute;
+  width: 564px;
+  top: 84px;
+  left: 115px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 55px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.viena .overlap {
+  position: absolute;
+  width: 1289px;
+  height: 966px;
+  top: 411px;
+  left: 104px;
+}
+
+.viena .membantu-temukan {
+  position: absolute;
+  width: 1150px;
+  top: 0;
+  left: 11px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 100px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .rumah-impian-hadir {
+  position: absolute;
+  top: 275px;
+  left: 0;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .span {
+  font-weight: 700;
+}
+
+.viena .text-wrapper-8 {
+  font-family: "Inter-Regular", Helvetica;
+}
+
+.viena .rectangle {
+  position: absolute;
+  width: 505px;
+  height: 162px;
+  top: 526px;
+  left: 11px;
+  background-color: #ffffff;
+}
+
+.viena .text-wrapper-9 {
+  position: absolute;
+  top: 575px;
+  left: 60px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #088250;
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.viena .image {
+  position: absolute;
+  width: 98px;
+  height: 136px;
+  top: 539px;
+  left: 540px;
+  aspect-ratio: 0.72;
+  object-fit: cover;
+}
+
+.viena .screenshot {
+  position: absolute;
+  width: 1286px;
+  height: 1173px;
+  top: 371px;
+  left: 1485px;
+  aspect-ratio: 1.1;
+  object-fit: cover;
+}
+
